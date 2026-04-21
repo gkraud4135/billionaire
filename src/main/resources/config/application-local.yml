@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: tocknock
+  config:
+    activate:
+      on-profile: local
+    import: datasource-local.yml
+
+  # jsp
+  mvc:
+    view:
+      prefix: /WEB-INF/view/
+      suffix: .jsp
+
+  # jsp reload
+  devtools:
+    livereload:
+      enabled: true
+
+
+
+
