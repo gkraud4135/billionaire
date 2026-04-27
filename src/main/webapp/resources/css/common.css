@@ -1,0 +1,64 @@
+/* 전체 배경 */
+body {
+    background: #e9ecef;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+/* 상단바 */
+.top-bar {
+    height: 60px;
+    backdrop-filter: blur(6px);
+    background: rgba(43, 47, 54, 0.85);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* 가운데 정렬 핵심 */
+    padding: 0 30px;
+}
+
+/* 타이틀 */
+.title {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* 업로드 버튼 */
+.upload-btn {
+    position: absolute;
+    right: 30px;
+
+    background: #6b747e;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.upload-btn:hover {
+    background: #5a6268;
+}
+
+
+
+/* 파일 리스트 */
+.file-list {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* 파일 한 줄 */
+.file-item {
+    padding: 12px;
+    border-bottom: 1px solid #dee2e6;
+    cursor: pointer;
+}
+
+.file-item:hover {
+    background: #f1f3f5;
+}

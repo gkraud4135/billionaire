@@ -3,7 +3,7 @@ server:
 
 spring:
   application:
-    name: tocknock
+    name: billion
   config:
     activate:
       on-profile: local

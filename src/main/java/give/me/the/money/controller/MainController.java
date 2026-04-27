@@ -17,6 +17,11 @@ public class MainController {
         return "index";
     }
 
+    @GetMapping("/upload")
+    public String uploadPage() {
+        return "upload";
+    }
+
     @GetMapping("/business-exception-test")
     public String businessExceptionTest(String isError) {
         if("true".equals(isError)) {
